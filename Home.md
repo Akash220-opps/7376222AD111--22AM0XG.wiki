@@ -9,6 +9,8 @@ step2:install docker<br>
 ![Screenshot 2024-08-12 122605](https://github.com/user-attachments/assets/659b03b8-9a97-4707-a760-794c73e35266)
 ![Screenshot 2024-08-12 123524](https://github.com/user-attachments/assets/5cc82e7a-3da3-47c0-9db0-f7237cc51087)
 ![Screenshot 2024-08-12 123524](https://github.com/user-attachments/assets/e227e538-0543-447f-a249-0bdadd02daf3)
+![Screenshot 2024-08-12 144229](https://github.com/user-attachments/assets/f43da353-69ab-4c24-aea9-d4761e1f147d)
+![Screenshot 2024-08-12 144412](https://github.com/user-attachments/assets/6e9b85d8-bb71-40dd-b8a3-3f5f001e0555)
 
 
 
