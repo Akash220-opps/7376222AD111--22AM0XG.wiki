@@ -2,5 +2,14 @@ Welcome to the 7376222AD111--22AM0XG wiki!<br>
 step1:create a account<br>
 step2:install docker<br>
 ![Screenshot 2024-08-12 121120](https://github.com/user-attachments/assets/0020f8c6-d9a8-4b23-a68d-4334f862d7c9)
+![Screenshot 2024-08-12 121709](https://github.com/user-attachments/assets/58f1f1b8-78e3-4bee-870b-d39e40368cad)
+![Screenshot 2024-08-12 121750](https://github.com/user-attachments/assets/d1f1a6ba-1f5c-4374-8f76-dd9f4fa27eff)
+![Screenshot 2024-08-12 121853](https://github.com/user-attachments/assets/0505cadf-2511-4c59-9730-8117fa73858e)
+![Screenshot 2024-08-12 122001](https://github.com/user-attachments/assets/5a5dbb99-573b-4339-bd0a-109cd076e115)
+![Screenshot 2024-08-12 122605](https://github.com/user-attachments/assets/659b03b8-9a97-4707-a760-794c73e35266)
+![Screenshot 2024-08-12 123524](https://github.com/user-attachments/assets/5cc82e7a-3da3-47c0-9db0-f7237cc51087)
+![Screenshot 2024-08-12 123524](https://github.com/user-attachments/assets/e227e538-0543-447f-a249-0bdadd02daf3)
+
+
 
 
