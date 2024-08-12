@@ -13,6 +13,7 @@ step2:install docker<br>
 ![Screenshot 2024-08-12 144412](https://github.com/user-attachments/assets/6e9b85d8-bb71-40dd-b8a3-3f5f001e0555)
 ![Screenshot 2024-08-12 144728](https://github.com/user-attachments/assets/287681de-fe9b-47f9-94cf-9339cdd55cb7)
 ![image](https://github.com/user-attachments/assets/8e5f34a4-4b2d-4f66-8342-166e58d1752c)
+![Screenshot 2024-08-12 151210](https://github.com/user-attachments/assets/c19f0c28-5bf6-4cd4-8421-69ea40cfe040)
 
 
 
