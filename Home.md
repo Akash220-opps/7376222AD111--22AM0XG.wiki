@@ -15,6 +15,16 @@ step2:install docker<br>
 ![image](https://github.com/user-attachments/assets/8e5f34a4-4b2d-4f66-8342-166e58d1752c)
 ![Screenshot 2024-08-12 151210](https://github.com/user-attachments/assets/c19f0c28-5bf6-4cd4-8421-69ea40cfe040)
 ![Screenshot 2024-08-12 155255](https://github.com/user-attachments/assets/ac0b5f9d-42de-426d-9466-7d5792955bbe)
+![Screenshot 2024-08-13 111200](https://github.com/user-attachments/assets/36a79ccb-81bc-4b3f-a1a0-6f855f0be1db)
+![Screenshot 2024-08-13 111209](https://github.com/user-attachments/assets/3c4b3e2a-43f5-4cb0-a714-b55f5e554d59)
+![Screenshot 2024-08-13 111218](https://github.com/user-attachments/assets/ea127094-0bbc-40b3-b974-89c0a318e666)
+![Screenshot 2024-08-13 111226](https://github.com/user-attachments/assets/9e311fbb-01dc-43dc-8679-d08891ea8a91)
+![Screenshot 2024-08-13 111226](https://github.com/user-attachments/assets/ed16a7f4-69e6-457d-96f5-833eab5cbcbb)
+![Screenshot 2024-08-13 111307](https://github.com/user-attachments/assets/661ad9bd-60b2-4645-9ecd-bfc06f6810df)
+![Screenshot 2024-08-13 111317](https://github.com/user-attachments/assets/f78fe9a7-ea20-4d03-8572-4308f7484e0a)
+![Screenshot 2024-08-13 111326](https://github.com/user-attachments/assets/8ffba81a-5c01-4b8f-995e-f6ab990fad32)
+![Screenshot 2024-08-13 111107](https://github.com/user-attachments/assets/b8aa4ae2-88fc-4f40-957a-3e62b01912d3)
+![Screenshot 2024-08-13 111141](https://github.com/user-attachments/assets/7f77763e-061f-43e6-aea6-e85f432bb88f)
 
 
 
